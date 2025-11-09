@@ -1,0 +1,61 @@
+name: nom_nom_kitchen
+description: "A restaurant management Flutter application with MVP architecture."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management & Dependency Injection
+  get_it: ^8.0.2
+  
+  # Internationalization
+  intl: ^0.20.2
+  
+  # Utilities
+  equatable: ^2.0.5
+  
+  # Image and Location Services
+  image_picker: ^1.0.4
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  google_maps_flutter: ^2.5.0
+  
+  # UI Components
+  smooth_page_indicator: ^1.1.0
+  pinput_plus: ^1.0.4
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Testing
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  # Assets
+  assets:
+    - assets/images/
+    - assets/locales/
+  
+  # Fonts
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
+  #       - asset: assets/fonts/Roboto-Bold.ttf
+  #         weight: 700
